@@ -35,3 +35,62 @@ Software engineer conducting a small orchestra of agents and keeping them in tun
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eikelandin/eikelandin/stats/dark/4-productive-time.svg">
   <img src="https://raw.githubusercontent.com/eikelandin/eikelandin/stats/light/4-productive-time.svg" alt="Commits by time of day" width="340">
 </picture>
+
+### Organizations
+
+The organization cards count public repositories only.
+
+#### [CedarLoom](https://github.com/CedarLoom)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eikelandin/eikelandin/stats/orgs/CedarLoom/dark/3-stats.svg">
+  <img src="https://raw.githubusercontent.com/eikelandin/eikelandin/stats/orgs/CedarLoom/light/3-stats.svg" alt="CedarLoom: stars, repositories, forks and open issues" width="340">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eikelandin/eikelandin/stats/orgs/CedarLoom/dark/1-repos-per-language.svg">
+  <img src="https://raw.githubusercontent.com/eikelandin/eikelandin/stats/orgs/CedarLoom/light/1-repos-per-language.svg" alt="CedarLoom: top languages by repository" width="340">
+</picture>
+
+#### [filamend](https://github.com/filamend)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eikelandin/eikelandin/stats/orgs/filamend/dark/3-stats.svg">
+  <img src="https://raw.githubusercontent.com/eikelandin/eikelandin/stats/orgs/filamend/light/3-stats.svg" alt="filamend: stars, repositories, forks and open issues" width="340">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eikelandin/eikelandin/stats/orgs/filamend/dark/1-repos-per-language.svg">
+  <img src="https://raw.githubusercontent.com/eikelandin/eikelandin/stats/orgs/filamend/light/1-repos-per-language.svg" alt="filamend: top languages by repository" width="340">
+</picture>
+
+#### [RangeFoundry](https://github.com/RangeFoundry)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eikelandin/eikelandin/stats/orgs/RangeFoundry/dark/3-stats.svg">
+  <img src="https://raw.githubusercontent.com/eikelandin/eikelandin/stats/orgs/RangeFoundry/light/3-stats.svg" alt="RangeFoundry: stars, repositories, forks and open issues" width="340">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eikelandin/eikelandin/stats/orgs/RangeFoundry/dark/1-repos-per-language.svg">
+  <img src="https://raw.githubusercontent.com/eikelandin/eikelandin/stats/orgs/RangeFoundry/light/1-repos-per-language.svg" alt="RangeFoundry: top languages by repository" width="340">
+</picture>
+
+#### [PiMetry](https://github.com/PiMetry)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eikelandin/eikelandin/stats/orgs/PiMetry/dark/3-stats.svg">
+  <img src="https://raw.githubusercontent.com/eikelandin/eikelandin/stats/orgs/PiMetry/light/3-stats.svg" alt="PiMetry: stars, repositories, forks and open issues" width="340">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eikelandin/eikelandin/stats/orgs/PiMetry/dark/1-repos-per-language.svg">
+  <img src="https://raw.githubusercontent.com/eikelandin/eikelandin/stats/orgs/PiMetry/light/1-repos-per-language.svg" alt="PiMetry: top languages by repository" width="340">
+</picture>
+
+#### [LandinHaus](https://github.com/LandinHaus)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eikelandin/eikelandin/stats/orgs/LandinHaus/dark/3-stats.svg">
+  <img src="https://raw.githubusercontent.com/eikelandin/eikelandin/stats/orgs/LandinHaus/light/3-stats.svg" alt="LandinHaus: stars, repositories, forks and open issues" width="340">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eikelandin/eikelandin/stats/orgs/LandinHaus/dark/1-repos-per-language.svg">
+  <img src="https://raw.githubusercontent.com/eikelandin/eikelandin/stats/orgs/LandinHaus/light/1-repos-per-language.svg" alt="LandinHaus: top languages by repository" width="340">
+</picture>
