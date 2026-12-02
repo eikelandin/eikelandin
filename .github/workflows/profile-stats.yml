@@ -75,11 +75,11 @@ jobs:
           path: cards
 
       # main only accepts pull requests, so the cards live on a one-commit branch
-      # that is rewritten on every run and keeps no history.
+      # that is rewritten on every run and keeps no history. Only light and dark
+      # are added, so nothing else in the working tree reaches the commit.
       - name: Publish cards to the stats branch
         run: |
           git switch --orphan stats
-          git rm -rf -q .
           mv cards/light cards/dark .
           git add light dark
           git commit -q -m "chore(stats): refresh profile stats cards"
