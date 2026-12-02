@@ -27,28 +27,36 @@ jobs:
     timeout-minutes: 20
     permissions:
       contents: read
+    strategy:
+      # A failed login skips the publish, so the stats branch keeps the last full set.
+      matrix:
+        login: ["${{ github.repository_owner }}", CedarLoom, filamend, RangeFoundry, PiMetry, LandinHaus]
     steps:
       # v0.13.0
       - uses: vn7n24fzkq/github-profile-summary-cards@7022eb6bd48de38b092f54110a8ff8185f2ac4a1
         env:
-          # PROFILE_STATS_TOKEN is optional: without it the cards show public data only.
-          GITHUB_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN || github.token }}
+          # PROFILE_STATS_TOKEN is optional: without it the owner's cards show public data only.
+          # Organization cards count public repositories only, so they get the default token.
+          GITHUB_TOKEN: ${{ matrix.login == github.repository_owner && secrets.PROFILE_STATS_TOKEN || github.token }}
         with:
-          USERNAME: ${{ github.repository_owner }}
+          USERNAME: ${{ matrix.login }}
           TIME_ZONE: Europe/Berlin
           AUTO_PUSH: false
 
       # The action renders every theme; keep one light and one dark set.
+      # Organization cards go to orgs/<login>/ so the owner's card paths stay the same.
       - name: Select themes
+        env:
+          DEST: ${{ matrix.login == github.repository_owner && 'cards' || format('cards/orgs/{0}', matrix.login) }}
         run: |
-          mkdir -p cards
-          cp -r profile-summary-card-output/github cards/light
-          cp -r profile-summary-card-output/github_dark cards/dark
+          mkdir -p "$DEST"
+          cp -r profile-summary-card-output/github "$DEST/light"
+          cp -r profile-summary-card-output/github_dark "$DEST/dark"
 
       # v7.0.2
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
-          name: stats-cards
+          name: stats-cards-${{ matrix.login }}
           path: cards
           if-no-files-found: error
           retention-days: 1
@@ -71,16 +79,17 @@ jobs:
       # v8.0.2
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
         with:
-          name: stats-cards
+          pattern: stats-cards-*
+          merge-multiple: true
           path: cards
 
       # main only accepts pull requests, so the cards live on a one-commit branch
-      # that is rewritten on every run and keeps no history. Only light and dark
-      # are added, so nothing else in the working tree reaches the commit.
+      # that is rewritten on every run and keeps no history. Only light, dark and
+      # orgs are added, so nothing else in the working tree reaches the commit.
       - name: Publish cards to the stats branch
         run: |
           git switch --orphan stats
-          mv cards/light cards/dark .
-          git add light dark
+          mv cards/light cards/dark cards/orgs .
+          git add light dark orgs
           git commit -q -m "chore(stats): refresh profile stats cards"
           git push --force origin stats
