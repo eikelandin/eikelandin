@@ -11,7 +11,7 @@ Software engineer conducting a small orchestra of agents and keeping them in tun
 [![PiMetry](https://img.shields.io/badge/PiMetry-pimetry.de-2b2b2b)](https://pimetry.de/en)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Eike%20Landin-0A66C2)](https://www.linkedin.com/in/eike-landin/)
 
-## Organizations
+## Projects
 
 <p>
   <a href="https://github.com/CedarLoom"><img src="https://avatars.githubusercontent.com/u/352180109?s=128" width="64" height="64" alt="CedarLoom" title="CedarLoom"></a>&nbsp;&nbsp;&nbsp;
