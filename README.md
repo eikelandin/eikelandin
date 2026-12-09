@@ -5,7 +5,7 @@
 
 # Eike Landin
 
-Software engineer conducting a small orchestra of agents and keeping them in tune. By day I build websites, online shops and custom software at [PiMetry](https://pimetry.de/).
+Software engineer conducting a small orchestra of agents and keeping them in tune.
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-eikelandin-db61a2?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/eikelandin)
 [![PiMetry](https://img.shields.io/badge/PiMetry-pimetry.de-2b2b2b)](https://pimetry.de/)
