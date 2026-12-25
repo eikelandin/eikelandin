@@ -16,12 +16,12 @@ concurrency:
 jobs:
   gates:
     permissions: { contents: read, pull-requests: read }
-    uses: LandinHaus/workflows/.github/workflows/gates.yml@9dc07bb8bfc8eb37087a3ee9f9bc2ba8ec3aeca0 # v0.14.1
+    uses: LandinHaus/workflows/.github/workflows/gates.yml@5451cd779cb51580a4562ffdd9d8843a836294cf # v0.18.0
     with:
       pr-body: true
   codeql:
     permissions: { security-events: write, contents: read, actions: read }
-    uses: LandinHaus/workflows/.github/workflows/codeql.yml@9dc07bb8bfc8eb37087a3ee9f9bc2ba8ec3aeca0 # v0.14.1
+    uses: LandinHaus/workflows/.github/workflows/codeql.yml@5451cd779cb51580a4562ffdd9d8843a836294cf # v0.18.0
     with:
       languages: '["actions"]'
   check:
